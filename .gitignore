@@ -1,0 +1,8 @@
+# west workspace
+dependencies/
+.west/
+build/
+artifacts/
+
+# macOS
+.DS_Store

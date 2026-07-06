@@ -1,0 +1,31 @@
+include:
+  # 右手 = central (ZMK Studio接続側)。USB経由のStudio接続も可能にしておく
+  - artifact: mk1_right
+    board: xiao_ble//zmk
+    shield: mk1_right
+    snippets:
+      - studio-rpc-usb-uart
+
+  # Studioロック解除済みビルド (&studio_unlock 不要で編集できる)
+  - artifact: mk1_right_studio_unlocked
+    board: xiao_ble//zmk
+    shield: mk1_right
+    snippets:
+      - studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO_LOCKING=n
+
+  # 左手 = peripheral
+  - artifact: mk1_left
+    board: xiao_ble//zmk
+    shield: mk1_left
+
+  # 設定リセット用 (ペアリング不調・設定破損時に一度書き込む)
+  - artifact: mk1_right_reset
+    board: xiao_ble//zmk
+    shield: mk1_right
+    cmake-args: -DCONFIG_ZMK_SETTINGS_RESET_ON_START=y
+
+  - artifact: mk1_left_reset
+    board: xiao_ble//zmk
+    shield: mk1_left
+    cmake-args: -DCONFIG_ZMK_SETTINGS_RESET_ON_START=y

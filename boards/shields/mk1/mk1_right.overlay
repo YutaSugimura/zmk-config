@@ -1,0 +1,6 @@
+#include "mk1.dtsi"
+
+// 右手(peripheral側kscan)の列を transform の 6〜11 列目に割り当てる
+&default_transform {
+    col-offset = <6>;
+};

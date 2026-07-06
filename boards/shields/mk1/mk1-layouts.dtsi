@@ -1,0 +1,68 @@
+#include <physical_layouts.dtsi>
+
+// mk1 physical layout (ZMK Studio の盤面表示に使用)
+// 座標は keyboards リポジトリ mk1/layout.json と同一ジオメトリ (1u = 100)
+/ {
+    mk1_layout: mk1_layout {
+        compatible = "zmk,physical-layout";
+        display-name = "mk1";
+
+        kscan = <&kscan0>;
+        transform = <&default_transform>;
+
+        keys //                    w   h    x    y  rot rx ry
+        // row 0
+        = <&key_physical_attrs 100 100    0   38 0 0 0>
+        , <&key_physical_attrs 100 100  100   38 0 0 0>
+        , <&key_physical_attrs 100 100  200   12 0 0 0>
+        , <&key_physical_attrs 100 100  300    0 0 0 0>
+        , <&key_physical_attrs 100 100  400   12 0 0 0>
+        , <&key_physical_attrs 100 100  500   25 0 0 0>
+        , <&key_physical_attrs 100 100  800   25 0 0 0>
+        , <&key_physical_attrs 100 100  900   12 0 0 0>
+        , <&key_physical_attrs 100 100 1000    0 0 0 0>
+        , <&key_physical_attrs 100 100 1100   12 0 0 0>
+        , <&key_physical_attrs 100 100 1200   38 0 0 0>
+        , <&key_physical_attrs 100 100 1300   38 0 0 0>
+        // row 1
+        , <&key_physical_attrs 100 100    0  138 0 0 0>
+        , <&key_physical_attrs 100 100  100  138 0 0 0>
+        , <&key_physical_attrs 100 100  200  112 0 0 0>
+        , <&key_physical_attrs 100 100  300  100 0 0 0>
+        , <&key_physical_attrs 100 100  400  112 0 0 0>
+        , <&key_physical_attrs 100 100  500  125 0 0 0>
+        , <&key_physical_attrs 100 100  800  125 0 0 0>
+        , <&key_physical_attrs 100 100  900  112 0 0 0>
+        , <&key_physical_attrs 100 100 1000  100 0 0 0>
+        , <&key_physical_attrs 100 100 1100  112 0 0 0>
+        , <&key_physical_attrs 100 100 1200  138 0 0 0>
+        , <&key_physical_attrs 100 100 1300  138 0 0 0>
+        // row 2
+        , <&key_physical_attrs 100 100    0  238 0 0 0>
+        , <&key_physical_attrs 100 100  100  238 0 0 0>
+        , <&key_physical_attrs 100 100  200  212 0 0 0>
+        , <&key_physical_attrs 100 100  300  200 0 0 0>
+        , <&key_physical_attrs 100 100  400  212 0 0 0>
+        , <&key_physical_attrs 100 100  500  225 0 0 0>
+        , <&key_physical_attrs 100 100  800  225 0 0 0>
+        , <&key_physical_attrs 100 100  900  212 0 0 0>
+        , <&key_physical_attrs 100 100 1000  200 0 0 0>
+        , <&key_physical_attrs 100 100 1100  212 0 0 0>
+        , <&key_physical_attrs 100 100 1200  238 0 0 0>
+        , <&key_physical_attrs 100 100 1300  238 0 0 0>
+        // row 3 (最下段: 外側3キー + 親指3キー)
+        , <&key_physical_attrs 100 100    0  338 0 0 0>
+        , <&key_physical_attrs 100 100  100  338 0 0 0>
+        , <&key_physical_attrs 100 100  200  312 0 0 0>
+        , <&key_physical_attrs 100 100  300  320 0 0 0>
+        , <&key_physical_attrs 100 100  400  332 0 0 0>
+        , <&key_physical_attrs 100 100  500  345 0 0 0>
+        , <&key_physical_attrs 100 100  800  345 0 0 0>
+        , <&key_physical_attrs 100 100  900  332 0 0 0>
+        , <&key_physical_attrs 100 100 1000  320 0 0 0>
+        , <&key_physical_attrs 100 100 1100  312 0 0 0>
+        , <&key_physical_attrs 100 100 1200  338 0 0 0>
+        , <&key_physical_attrs 100 100 1300  338 0 0 0>
+        ;
+    };
+};

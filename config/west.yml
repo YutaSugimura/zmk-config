@@ -1,0 +1,14 @@
+# 本家ZMK構成 (unified-zmk-config-template準拠)
+# revision: main — Zephyr 4.1移行後のボード名 (xiao_ble//zmk) を使うため。
+# Zephyr 4.1対応の安定版リリースが出たらそのタグに固定するのが望ましい
+manifest:
+  remotes:
+    - name: zmkfirmware
+      url-base: https://github.com/zmkfirmware
+  projects:
+    - name: zmk
+      remote: zmkfirmware
+      revision: main
+      import: app/west.yml
+  self:
+    path: config

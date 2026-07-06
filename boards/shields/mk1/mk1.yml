@@ -1,0 +1,11 @@
+file_format: "1"
+id: mk1
+name: mk1
+type: shield
+url: https://github.com/YutaSugimura/keyboards
+requires: [seeed_xiao]
+features:
+  - keys
+siblings:
+  - mk1_left
+  - mk1_right
